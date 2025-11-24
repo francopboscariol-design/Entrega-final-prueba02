@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato&family=Roboto:wght@300&display=swap');
+* {
+    box-sizing: border-box;
+}
+h1, h2,h3 {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    color: aliceblue;
+}
+
+p {
+    font-family: "Roboto", serif;
+    font-weight: 300;
+  }
+
+body{
+    background-color: #7f0000f3;
+}
+.navbar-brand img { width: 32px;}
+
+footer {
+    font-size: 20px;
+    color:#0842ff;
+}
+
